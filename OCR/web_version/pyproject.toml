@@ -1,0 +1,11 @@
+[project]
+name = "jsj-web"
+version = "0.1.0"
+description = "Web version of handwritten digit recognition"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "pillow>=9.0.0",
+    "flask>=2.0.0",
+]
